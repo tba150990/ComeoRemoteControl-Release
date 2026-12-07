@@ -1,6 +1,6 @@
 # Third-Party Licenses & Legal Notices — Comeo Remote Control
 
-**Comeo Remote Control Suite** (`v0.5.7`)  
+**Comeo Remote Control Suite** (`Android v0.6.4` / `Windows Host v0.6.8` / `iPadOS v0.5.4`)  
 **Copyright © 2026 @tba150990** (<https://github.com/tba150990>)  
 See [LICENSE](LICENSE) for primary ownership, terms of use, and full warranty/liability disclaimers.
 
@@ -13,12 +13,16 @@ Comeo Remote Control integrates, links against, or distributes the following thi
 | Component | Platforms | License | Source / Copyright |
 | :--- | :--- | :--- | :--- |
 | **FreeRDP 3.33.1** (`libfreerdp3`, `libfreerdp-client3`, `libwinpr3`) | Android, iOS | **Apache License 2.0** | <https://github.com/FreeRDP/FreeRDP> |
-| **OpenSSL 3.3.2** (`libssl`, `libcrypto`, `OpenSSL.xcframework`) | Android, iOS | **Apache License 2.0** | <https://www.openssl.org> / <https://github.com/krzyzanowskim/OpenSSL> |
+| **Moonlight Android & `moonlight-common-c`** (`libmoonlight-core.so`) | Android | **GNU GPL v3.0** | <https://github.com/moonlight-stream/moonlight-android> |
+| **LizardByte Sunshine** (Host integration / auto-PIN pairing API) | Windows Host, Android | **GNU GPL v3.0** | <https://github.com/LizardByte/Sunshine> |
+| **MikeTheTech Virtual-Display-Driver (`Root\MttVDD` v25.7.23)** | Windows Host | **MIT License** | <https://github.com/itsmikethetech/Virtual-Display-Driver> |
+| **OpenSSL 3.x** (`libssl`, `libcrypto`, `OpenSSL.xcframework`) | Android, iOS | **Apache License 2.0** | <https://www.openssl.org> / <https://github.com/krzyzanowskim/OpenSSL> |
+| **libopus** (Moonlight audio decoding) | Android | **BSD 3-Clause License** | <https://opus-codec.org> |
+| **BouncyCastle & OkHttp & jcodec** (Moonlight GameStream HTTP/TLS/SPS) | Android | **MIT / Apache 2.0 / FreeBSD** | BouncyCastle, Square OkHttp, JCodec |
 | **aFreeRDP Android JNI Integration Heritage** | Android, iOS | **Mozilla Public License 2.0 (MPL-2.0)** | FreeRDP Android JNI / UI heritage |
 | **AndroidX, Jetpack Compose & Material 3** | Android | **Apache License 2.0** | Google / The Android Open Source Project |
 | **Kotlin Standard Library & Coroutines** | Android | **Apache License 2.0** | JetBrains s.r.o. |
-| **parsec-vdd v0.45.1** (`ParsecVDisplay` Virtual Display Core) | Windows, Android, iOS | **MIT License** | Copyright © 2023 Nguyen Duy (<https://github.com/nomi-san/parsec-vdd>) |
-| **Parsec Virtual Display Adapter Driver (`Root\Parsec\VDA` v0.45 WHQL)** | Windows Host | **Proprietary WHQL Binary Notice** | Copyright © Parsec Cloud, Inc. (<https://parsec.app>) |
+| **parsec-vdd v0.45.1** (Legacy Virtual Display Core) | Windows Host, iOS | **MIT License** | Copyright © 2023 Nguyen Duy (<https://github.com/nomi-san/parsec-vdd>) |
 | **Nefarius `nefcon` (`nefconw.exe`)** | Windows Host | **MIT License** | Copyright © Nefarius Software Solutions e.U. (<https://github.com/nefarius/nefcon>) |
 | **cJSON 1.7.x** | iOS / FreeRDP | **MIT License** | Copyright © 2009–2017 Dave Gamble and cJSON contributors |
 | **libpng 1.6.x** | iOS / FreeRDP | **PNG Reference Library License v2** | <http://www.libpng.org/pub/png/src/libpng-LICENSE.txt> |
