@@ -1,6 +1,6 @@
 # Comeo Remote Control
 
-Bộ giải pháp điều khiển máy tính Windows từ xa độ trễ thấp đa nền tảng (**Windows Host `v0.6.27`**, **Windows Client `v0.6.19`**, **iPadOS / iOS `v0.6.19` Build 79**, **Android / Tablet `v0.6.18`**), kết hợp **Comeo Direct LAN / VPN** (`TCP 23580` / `UDP+FEC 23582`), **Sunshine / Moonlight** (`120–144Hz`) và **Windows RDP** (`FreeRDP 3.33.1`, `TCP 3389`).
+Bộ giải pháp điều khiển máy tính Windows từ xa độ trễ thấp đa nền tảng (**Windows Host `v0.6.27`**, **Windows Client `v0.6.19`**, **iPadOS / iOS `v0.6.20` Build 80**, **Android / Tablet `v0.6.19`**), kết hợp **Comeo Direct LAN / VPN** (`TCP 23580` / `UDP+FEC 23582`), **Sunshine / Moonlight** (`120–144Hz`) và **Windows RDP** (`FreeRDP 3.33.1`, `TCP 3389`).
 
 > **Bản quyền:** Copyright © 2026 **@tba150990** (<https://github.com/tba150990>).  
 > **Miễn trừ trách nhiệm:** Phần mềm được cung cấp theo nguyên trạng (**"AS IS"**). Người dùng tự chịu mọi rủi ro khi cài đặt và sử dụng — xem chi tiết tại [`LICENSE`](LICENSE) và [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
@@ -15,8 +15,8 @@ Kênh phát hành công khai & cập nhật tự động: <https://github.com/tb
 | :--- | :--- | :--- | :--- |
 | **Windows Host (PC bị điều khiển)** | `v0.6.27` | `Comeo-DirectHost-Setup-v0.6.27.exe` / `Comeo-DirectHost-Windows-Setup-v0.6.27.zip` | Kèm driver màn hình ảo `MttVDD`, Sunshine & tự động kiểm tra cập nhật |
 | **Windows Client (PC điều khiển)** | `v0.6.19` | `ComeoRemoteControl-Windows-Client-v0.6.19.exe` / `Comeo-WindowsClient-v0.6.19.zip` | Chạy trực tiếp (`.NET 4.x`), tự tải & thay thế cập nhật |
-| **Android / Tablet (`arm64-v8a`)** | `v0.6.18` | `ComeoRemoteControl-0.6.18-android-arm64.apk` | Tích hợp `AppUpdater` tự tải & cài APK mới |
-| **iPadOS / iOS (Unsigned IPA)** | `v0.6.19` (Build `79`) | `ComeoRemoteControl-0.6.19-build79-iPad-unsigned.ipa` | Cài qua Sideloadly / AltStore / SideStore / TrollStore; kiểm tra cập nhật trong app |
+| **Android / Tablet (`arm64-v8a`)** | `v0.6.19` | `ComeoRemoteControl-0.6.19-android-arm64.apk` | Tích hợp `AppUpdater` tự tải & cài APK mới |
+| **iPadOS / iOS (Unsigned IPA)** | `v0.6.20` (Build `80`) | `ComeoRemoteControl-0.6.20-build80-iPad-unsigned.ipa` | Cài qua Sideloadly / AltStore / SideStore / TrollStore; kiểm tra cập nhật trong app |
 
 ---
 
