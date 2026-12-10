@@ -1,6 +1,6 @@
-# Hướng dẫn cài đặt & sử dụng Comeo Remote Control trên iPadOS / iOS (`v0.6.19`)
+# Hướng dẫn cài đặt & sử dụng Comeo Remote Control trên iPadOS / iOS (`v0.6.20`)
 
-Ứng dụng **Comeo Remote Control iPadOS/iOS `v0.6.19` (Build `79`)** hỗ trợ đồng bộ tính năng với Android & Windows Client: **Comeo Direct LAN / VPN (`TCP 23580`, `UDP+FEC 23582`)**, giải mã phần cứng **VideoToolbox HEVC (H.265) / H.264**, **Sunshine / Moonlight (`120–144Hz`)**, **Windows RDP (`FreeRDP 3.33.1`, `TCP 3389`)**, tự động đăng nhập theo từng máy, quét mạng LAN & OpenVPN/Tailscale (`UDP 23581`), điều khiển màn hình ảo `MttVDD` (la bàn 8 vị trí gồm 4 góc), Privacy Screen, âm thanh `48kHz`, truyền tệp 2 chiều và **kiểm tra cập nhật trực tiếp từ Server**.
+Ứng dụng **Comeo Remote Control iPadOS/iOS `v0.6.20` (Build `80`)** hỗ trợ đồng bộ tính năng với Android & Windows Client: **Comeo Direct LAN / VPN (`TCP 23580`, `UDP+FEC 23582`)**, giải mã phần cứng **VideoToolbox HEVC (H.265) / H.264**, **Sunshine / Moonlight (`120–144Hz`)**, **Windows RDP (`FreeRDP 3.33.1`, `TCP 3389`)**, tự động đăng nhập theo từng máy, quét mạng LAN & OpenVPN/Tailscale (`UDP 23581`), điều khiển màn hình ảo `MttVDD` (la bàn 8 vị trí gồm 4 góc), Privacy Screen, âm thanh `48kHz`, truyền tệp 2 chiều và **kiểm tra cập nhật trực tiếp từ Server**.
 
 > **Bản quyền:** Copyright © 2026 **@tba150990** (<https://github.com/tba150990>).  
 > **Miễn trừ trách nhiệm:** Phần mềm cung cấp theo nguyên trạng (**"AS IS"**). Người dùng tự chịu toàn bộ rủi ro khi cài đặt và sử dụng; xem chi tiết tại [`LICENSE`](LICENSE) và mục **?** -> **Phiên bản & Giấy phép** trong ứng dụng.
@@ -18,7 +18,7 @@
    - Vào **Settings -> System -> Remote Desktop -> ON** (cổng mặc định `3389`).
 
 ### File `.ipa`:
-- Tải file `ComeoRemoteControl-0.6.19-build79-iPad-unsigned.ipa` tại:  
+- Tải file `ComeoRemoteControl-0.6.20-build80-iPad-unsigned.ipa` tại:  
   <https://github.com/tba150990/ComeoRemoteControl-Release/releases/tag/latest>
 
 ---
@@ -29,7 +29,7 @@
 
 ### Cách A: Sideloadly (Windows / macOS)
 1. Tải [Sideloadly](https://sideloadly.io/), cắm iPad/iPhone qua cáp USB và nhấn **Tin cậy (Trust)**.
-2. Kéo file `ComeoRemoteControl-0.6.19-build79-iPad-unsigned.ipa` vào Sideloadly.
+2. Kéo file `ComeoRemoteControl-0.6.20-build80-iPad-unsigned.ipa` vào Sideloadly.
 3. Nhập Apple ID -> nhấn **Start**.
 4. Trên iPad, vào **Cài đặt -> Cài đặt chung -> Quản lý VPN & Thiết bị** -> **Tin cậy** chứng chỉ Apple ID của bạn.
 
